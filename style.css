@@ -4,93 +4,16 @@ margin:0;
 line-height:1.6;
 color:#333;
 }
-header,footer{
-background:#0b3d2e;
-color:white;
-padding:20px;
-}
-nav{
-display:flex;
-justify-content:space-between;
-align-items:center;
-}
-nav ul{
-display:flex;
-gap:20px;
-list-style:none;
-}
-nav a{
-color:white;
-text-decoration:none;
-}
-.hero{
-text-align:center;
-padding:60px 10%;
-background:#eef5f1;
-}
-.hero img{
-width:220px;
-height:220px;
-object-fit:cover;
-border-radius:50%;
-}
-.button{
-display:inline-block;
-background:#0b3d2e;
-color:white;
-padding:12px 20px;
-text-decoration:none;
-border-radius:5px;
-}
-section{
-padding:40px 10%;
-}
-.cards{
-display:flex;
-gap:20px;
-}
-.cards div,.card{
-background:#f5f5f5;
-padding:20px;
-border-radius:10px;
-flex:1;
-}
-footer{
-text-align:center;
-}
-/* Professional academic style */
+
+
+/* Professional academic typography */
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Open Sans', Arial, sans-serif;
     color: #333333;
 }
 
 
 h1, h2, h3 {
-    font-family: Georgia, serif;
-}
-
-
-header, footer {
-    background: #12372A;
-}
-
-
-.hero {
-    background: #F1F5F3;
-}
-
-
-.button {
-    background: #12372A;
-}
-
-
-.card {
-    border-left: 5px solid #436850;
-}
-@media(max-width:700px){
-nav,.cards{
-flex-direction:column;
-}
+    font-family: 'Merriweather', Georgia, serif;
 }
