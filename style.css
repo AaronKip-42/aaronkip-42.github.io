@@ -58,6 +58,37 @@ flex:1;
 footer{
 text-align:center;
 }
+/* Professional academic style */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+
+header, footer {
+    background: #12372A;
+}
+
+
+.hero {
+    background: #F1F5F3;
+}
+
+
+.button {
+    background: #12372A;
+}
+
+
+.card {
+    border-left: 5px solid #436850;
+}
 @media(max-width:700px){
 nav,.cards{
 flex-direction:column;
