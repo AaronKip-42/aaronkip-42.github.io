@@ -1,6 +1,11 @@
 /* ==========================================
    KIPNGENO AARON
-   PROFESSIONAL ACADEMIC PORTFOLIO
+   PROFESSIONAL PUBLIC HEALTH PORTFOLIO
+========================================== */
+
+
+/* ==========================================
+   1. GLOBAL SETTINGS
 ========================================== */
 
 * {
@@ -14,15 +19,17 @@ html {
 body {
     margin: 0;
     padding: 0;
+
     font-family: 'Open Sans', Arial, sans-serif;
     line-height: 1.7;
+
     color: #263832;
-    background-color: #E7F0EB;
+    background-color: #DDEAE3;
 }
 
 
 /* ==========================================
-   TYPOGRAPHY
+   2. TYPOGRAPHY
 ========================================== */
 
 h1,
@@ -44,7 +51,7 @@ p {
 
 
 /* ==========================================
-   HEADER
+   3. HEADER
 ========================================== */
 
 header {
@@ -56,6 +63,7 @@ header {
     );
 
     color: #ffffff;
+
     padding: 18px 8%;
 
     box-shadow:
@@ -63,12 +71,13 @@ header {
 
     position: sticky;
     top: 0;
+
     z-index: 1000;
 }
 
 
 /* ==========================================
-   NAVIGATION
+   4. NAVIGATION
 ========================================== */
 
 nav {
@@ -79,22 +88,30 @@ nav {
 
 nav h2 {
     color: #ffffff;
+
     margin: 0;
+
     font-size: 1.4rem;
 }
 
 nav ul {
     display: flex;
+
     gap: 22px;
+
     list-style: none;
+
     margin: 0;
     padding: 0;
 }
 
 nav a {
     color: #ffffff;
+
     text-decoration: none;
+
     font-weight: 600;
+
     transition: color 0.3s ease;
 }
 
@@ -104,11 +121,12 @@ nav a:hover {
 
 
 /* ==========================================
-   HERO
+   5. HERO SECTION
 ========================================== */
 
 .hero {
     text-align: center;
+
     padding: 80px 10%;
 
     background: linear-gradient(
@@ -119,12 +137,17 @@ nav a:hover {
     );
 }
 
+
+/* PROFILE PHOTO */
+
 .hero img {
     width: 220px;
     height: 220px;
+
     object-fit: cover;
 
     border-radius: 50%;
+
     border: 6px solid #EAF3EE;
 
     box-shadow:
@@ -142,48 +165,73 @@ nav a:hover {
         0 14px 32px rgba(47, 107, 91, 0.30);
 }
 
+
+/* NAME */
+
 .hero h1 {
     font-size: 2.5rem;
-    margin: 25px 0 10px;
+
+    margin-top: 25px;
+    margin-bottom: 10px;
+
     color: #204E42;
 }
 
+
+/* PROFESSIONAL TITLE */
+
 .professional-title {
     color: #315F52;
+
     font-size: 1.35rem;
+
     margin: 10px 0;
 }
 
+
+/* PROFESSIONAL FOCUS */
+
 .professional-focus {
     color: #49685E;
+
     font-size: 1.05rem;
+
     font-weight: 600;
+
     margin-top: 5px;
 }
 
+
+/* HERO DESCRIPTION */
+
 .hero-description {
     max-width: 760px;
+
     margin: 15px auto;
+
     font-size: 1.1rem;
 }
 
 
 /* ==========================================
-   BUTTONS
+   6. BUTTONS
 ========================================== */
 
 .button {
     display: inline-block;
 
     background: #2F6B5B;
+
     color: #ffffff;
 
     padding: 12px 25px;
+
     margin: 10px 5px;
 
     border-radius: 7px;
 
     text-decoration: none;
+
     font-weight: 600;
 
     box-shadow:
@@ -191,38 +239,58 @@ nav a:hover {
 
     transition:
         background 0.3s ease,
-        transform 0.3s ease;
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 .button:hover {
     background: #245447;
+
     transform: translateY(-3px);
+
+    box-shadow:
+        0 7px 15px rgba(47, 107, 91, 0.25);
 }
 
 
 /* ==========================================
-   GENERAL SECTIONS
+   7. GENERAL SECTIONS
 ========================================== */
 
 section {
     padding: 60px 10%;
 }
 
+
+/* ABOUT */
+
 #about {
     background: #DDEAE3;
 }
+
+
+/* RESEARCH */
 
 #research {
     background: #C9DDD2;
 }
 
+
+/* PUBLICATIONS */
+
 #publications {
     background: #D7E6DE;
 }
 
+
+/* EXPERIENCE */
+
 #experience {
     background: #C5D9CE;
 }
+
+
+/* CONTACT */
 
 #contact {
     background: #DCE9E2;
@@ -230,64 +298,150 @@ section {
 
 
 /* ==========================================
-   RESEARCH INTEREST CARDS
+   8. RESEARCH INTRODUCTION
 ========================================== */
 
-.cards {
-    display: flex;
-    gap: 22px;
-    flex-wrap: wrap;
+.section-intro {
+    max-width: 700px;
+
+    margin-top: -10px;
+    margin-bottom: 30px;
+
+    color: #49685E;
 }
 
-.cards div {
-    flex: 1;
-    min-width: 220px;
+
+/* ==========================================
+   9. RESEARCH SLIDER
+========================================== */
+
+.research-slider-wrapper {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+/* SLIDING AREA */
+
+.research-slider {
+    display: flex;
+
+    gap: 22px;
+
+    overflow-x: auto;
+
+    scroll-behavior: smooth;
+
+    scroll-snap-type: x mandatory;
+
+    padding: 15px 5px 25px;
+
+    width: 100%;
+
+    scrollbar-width: thin;
+
+    scrollbar-color:
+        #568F7A
+        #C9DDD2;
+}
+
+
+/* WEBKIT SCROLLBAR */
+
+.research-slider::-webkit-scrollbar {
+    height: 7px;
+}
+
+.research-slider::-webkit-scrollbar-track {
+    background: #C9DDD2;
+
+    border-radius: 10px;
+}
+
+.research-slider::-webkit-scrollbar-thumb {
+    background: #568F7A;
+
+    border-radius: 10px;
+}
+
+
+/* ==========================================
+   10. RESEARCH CARDS
+========================================== */
+
+.research-card {
+    flex: 0 0 calc(33.333% - 15px);
+
+    min-width: 270px;
+
+    scroll-snap-align: start;
 
     background: #EDF4F0;
 
-    padding: 25px;
+    padding: 28px 22px;
 
-    border-radius: 12px;
+    border-radius: 14px;
 
     border-top: 5px solid #568F7A;
 
+    text-align: center;
+
     box-shadow:
-        0 5px 16px rgba(47, 107, 91, 0.12);
+        0 6px 18px rgba(47, 107, 91, 0.14);
 
     transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+
+    animation:
+        researchFade 0.8s ease both;
 }
 
-.cards div:hover {
-    transform: translateY(-7px);
+.research-card:hover {
+    transform: translateY(-8px);
 
     box-shadow:
-        0 10px 24px rgba(47, 107, 91, 0.20);
+        0 14px 28px rgba(47, 107, 91, 0.22);
+}
+
+.research-card h3 {
+    margin-top: 5px;
+
+    margin-bottom: 12px;
+
+    color: #245447;
+
+    font-size: 1.15rem;
+}
+
+.research-card p {
+    color: #40584F;
+
+    margin-bottom: 0;
 }
 
 
-/* Research cards with symbols */
-
-.research-card {
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-
-    animation: researchFade 0.8s ease both;
-}
+/* ==========================================
+   11. RESEARCH SYMBOLS
+========================================== */
 
 .research-icon {
-    width: 65px;
-    height: 65px;
+    width: 70px;
+    height: 70px;
 
     margin: 0 auto 18px;
 
     display: flex;
+
     align-items: center;
     justify-content: center;
 
-    font-size: 2rem;
+    font-size: 2.1rem;
 
     background: #C8DDD1;
 
@@ -302,18 +456,90 @@ section {
 }
 
 .research-card:hover .research-icon {
-    transform: scale(1.12) rotate(4deg);
+    transform:
+        scale(1.12)
+        rotate(4deg);
+
     background: #B5D1C1;
 }
 
+
+/* ==========================================
+   12. RESEARCH SLIDER ARROWS
+========================================== */
+
+.slider-btn {
+    flex-shrink: 0;
+
+    width: 46px;
+    height: 46px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #2F6B5B;
+
+    color: #ffffff;
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 5px 14px rgba(47, 107, 91, 0.22);
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.slider-btn:hover {
+    background: #245447;
+
+    transform: scale(1.08);
+}
+
+.slider-btn:active {
+    transform: scale(0.95);
+}
+
+
+/* SLIDER INSTRUCTION */
+
+.slider-instruction {
+    text-align: center;
+
+    color: #49685E;
+
+    font-size: 0.9rem;
+
+    margin-top: 10px;
+}
+
+
+/* ==========================================
+   13. RESEARCH CARD ENTRANCE ANIMATION
+========================================== */
+
 @keyframes researchFade {
+
     from {
         opacity: 0;
+
         transform: translateY(25px);
     }
 
     to {
         opacity: 1;
+
         transform: translateY(0);
     }
 }
@@ -338,15 +564,24 @@ section {
     animation-delay: 0.5s;
 }
 
+.research-card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.research-card:nth-child(7) {
+    animation-delay: 0.7s;
+}
+
 
 /* ==========================================
-   PUBLICATION CARDS
+   14. PUBLICATION CARDS
 ========================================== */
 
 .card {
     background: #EDF4F0;
 
     padding: 28px;
+
     margin: 22px 0;
 
     border-radius: 12px;
@@ -370,6 +605,7 @@ section {
 
 .card h3 {
     margin-top: 0;
+
     color: #245447;
 }
 
@@ -377,12 +613,16 @@ section {
     color: #364D45;
 }
 
+
+/* DOI BUTTON */
+
 .card a {
     display: inline-block;
 
     margin-top: 10px;
 
     background: #3F7D6A;
+
     color: #ffffff;
 
     padding: 9px 16px;
@@ -390,6 +630,7 @@ section {
     border-radius: 6px;
 
     text-decoration: none;
+
     font-weight: 600;
 
     transition:
@@ -399,52 +640,78 @@ section {
 
 .card a:hover {
     background: #245447;
+
     transform: translateY(-2px);
 }
 
 
 /* ==========================================
-   EXPERIENCE
+   15. PROFESSIONAL EXPERIENCE
 ========================================== */
 
 .experience-item {
     background: #EAF2ED;
+
     padding: 20px 24px;
+
     margin-bottom: 18px;
 
     border-left: 5px solid #568F7A;
+
     border-radius: 10px;
 
     box-shadow:
         0 4px 12px rgba(47, 107, 91, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.experience-item:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 8px 18px rgba(47, 107, 91, 0.16);
 }
 
 #experience h3 {
     margin-top: 0;
+
     margin-bottom: 5px;
+
     color: #245447;
 }
 
 #experience p {
     margin-top: 0;
+
     margin-bottom: 0;
 }
 
 
 /* ==========================================
-   CONTACT
+   16. CONTACT
 ========================================== */
 
 #contact a {
     color: #245447;
+
     font-weight: 700;
+
     text-decoration: none;
 }
 
 #contact a:hover {
     color: #3F7D6A;
+
     text-decoration: underline;
 }
+
+
+/* ==========================================
+   17. PROFESSIONAL PROFILE LINKS
+========================================== */
 
 .profile-links {
     margin-top: 20px;
@@ -454,9 +721,11 @@ section {
     display: inline-block;
 
     background: #3F7D6A;
+
     color: #ffffff !important;
 
     padding: 10px 16px;
+
     margin: 5px;
 
     border-radius: 6px;
@@ -470,13 +739,15 @@ section {
 
 .profile-links a:hover {
     background: #245447;
+
     transform: translateY(-2px);
+
     text-decoration: none;
 }
 
 
 /* ==========================================
-   FOOTER
+   18. FOOTER
 ========================================== */
 
 footer {
@@ -493,9 +764,13 @@ footer {
     padding: 28px;
 }
 
+footer p {
+    margin: 5px 0;
+}
+
 
 /* ==========================================
-   REDUCED MOTION ACCESSIBILITY
+   19. ACCESSIBILITY
 ========================================== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -508,16 +783,35 @@ footer {
     .research-icon,
     .button,
     .card,
-    .cards div,
-    .hero img {
+    .experience-item,
+    .hero img,
+    .slider-btn {
+
         animation: none;
+
         transition: none;
+    }
+
+    .research-slider {
+        scroll-behavior: auto;
     }
 }
 
 
 /* ==========================================
-   MOBILE RESPONSIVE DESIGN
+   20. TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .research-card {
+        flex: 0 0 calc(50% - 12px);
+    }
+}
+
+
+/* ==========================================
+   21. MOBILE
 ========================================== */
 
 @media (max-width: 700px) {
@@ -526,43 +820,90 @@ footer {
         position: static;
     }
 
+
     nav {
         flex-direction: column;
+
         gap: 15px;
     }
 
+
     nav ul {
         flex-wrap: wrap;
+
         justify-content: center;
+
         gap: 12px;
     }
+
 
     .hero {
         padding: 55px 7%;
     }
 
+
     .hero img {
         width: 180px;
+
         height: 180px;
     }
+
 
     .hero h1 {
         font-size: 1.8rem;
     }
 
+
     .professional-title {
         font-size: 1.1rem;
     }
+
+
+    .professional-focus {
+        font-size: 0.95rem;
+    }
+
 
     h2 {
         font-size: 1.6rem;
     }
 
+
     section {
         padding: 45px 7%;
     }
 
-    .cards {
-        flex-direction: column;
+
+    /* One research card on phone */
+
+    .research-card {
+        flex: 0 0 85%;
+
+        min-width: 85%;
+    }
+
+
+    /* Smaller slider buttons */
+
+    .slider-btn {
+        width: 38px;
+
+        height: 38px;
+
+        font-size: 1.2rem;
+    }
+
+
+    .research-slider-wrapper {
+        gap: 6px;
+    }
+
+
+    .profile-links a {
+        display: block;
+
+        text-align: center;
+
+        margin: 10px 0;
     }
 }
