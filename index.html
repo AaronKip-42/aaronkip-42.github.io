@@ -159,7 +159,7 @@ and community health challenges.
 
 
 <!-- =====================================
-     RESEARCH INTERESTS SLIDER
+     RESEARCH INTERESTS
 ===================================== -->
 
 <section id="research">
@@ -177,12 +177,12 @@ Explore my key areas of research and professional interest.
 <div class="research-slider-wrapper">
 
 
-<!-- Previous Button -->
+<!-- LEFT ARROW -->
 
 <button
 type="button"
 class="slider-btn prev"
-aria-label="Previous research interests">
+aria-label="Previous research interest">
 
 &#10094;
 
@@ -190,15 +190,16 @@ aria-label="Previous research interests">
 
 
 
-<!-- Research Slider -->
+<!-- =====================================
+     RESEARCH SLIDER
+===================================== -->
 
 <div
 class="research-slider"
 id="researchSlider">
 
 
-
-<!-- WASH -->
+<!-- 1. WASH -->
 
 <div class="research-card">
 
@@ -219,7 +220,7 @@ shared sanitation, and sustainable sanitation interventions.
 
 
 
-<!-- Environmental Health -->
+<!-- 2. ENVIRONMENTAL HEALTH -->
 
 <div class="research-card">
 
@@ -240,7 +241,7 @@ and environmental determinants of population health.
 
 
 
-<!-- Community Health -->
+<!-- 3. COMMUNITY HEALTH -->
 
 <div class="research-card">
 
@@ -261,7 +262,7 @@ community health systems, and population health.
 
 
 
-<!-- Public Health Data -->
+<!-- 4. PUBLIC HEALTH DATA -->
 
 <div class="research-card">
 
@@ -282,7 +283,7 @@ monitoring and evaluation, and evidence-based decision-making.
 
 
 
-<!-- Occupational Health -->
+<!-- 5. OCCUPATIONAL HEALTH -->
 
 <div class="research-card">
 
@@ -303,7 +304,7 @@ hazard prevention, worker safety, and healthy work environments.
 
 
 
-<!-- Health Promotion -->
+<!-- 6. HEALTH PROMOTION -->
 
 <div class="research-card">
 
@@ -324,7 +325,7 @@ disease prevention, and community-based health promotion.
 
 
 
-<!-- Community Engagement -->
+<!-- 7. COMMUNITY ENGAGEMENT -->
 
 <div class="research-card">
 
@@ -347,13 +348,12 @@ community empowerment, and locally responsive health programmes.
 </div>
 
 
-
-<!-- Next Button -->
+<!-- RIGHT ARROW -->
 
 <button
 type="button"
 class="slider-btn next"
-aria-label="Next research interests">
+aria-label="Next research interest">
 
 &#10095;
 
@@ -364,8 +364,9 @@ aria-label="Next research interests">
 
 
 <p class="slider-instruction">
-Use the arrows or swipe to explore research interests.
+Research interests rotate automatically. You can also use the arrows or swipe.
 </p>
+
 
 </section>
 
@@ -745,7 +746,7 @@ Researcher | Data Analyst
 
 
 <!-- =====================================
-     WORKING RESEARCH SLIDER JAVASCRIPT
+     AUTOMATIC RESEARCH SLIDER
 ===================================== -->
 
 <script>
@@ -762,11 +763,12 @@ document.addEventListener("DOMContentLoaded", function () {
         document.querySelector(".slider-btn.next");
 
 
-    if (!slider || !previousButton || !nextButton) {
-        console.log("Research slider elements were not found.");
+    if (!slider) {
         return;
     }
 
+
+    /* Calculate the width of one card */
 
     function getScrollDistance() {
 
@@ -781,30 +783,107 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    nextButton.addEventListener("click", function () {
+    /* Move to the next card */
+
+    function slideNext() {
+
+        const maxScroll =
+            slider.scrollWidth - slider.clientWidth;
+
+
+        /* Return to beginning after last card */
+
+        if (slider.scrollLeft >= maxScroll - 10) {
+
+            slider.scrollTo({
+                left: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+        else {
+
+            slider.scrollBy({
+                left: getScrollDistance(),
+                behavior: "smooth"
+            });
+
+        }
+
+    }
+
+
+    /* Move backwards */
+
+    function slidePrevious() {
 
         slider.scrollBy({
-
-            left: getScrollDistance(),
-
-            behavior: "smooth"
-
-        });
-
-    });
-
-
-    previousButton.addEventListener("click", function () {
-
-        slider.scrollBy({
-
             left: -getScrollDistance(),
-
             behavior: "smooth"
-
         });
 
-    });
+    }
+
+
+    /* RIGHT ARROW */
+
+    if (nextButton) {
+
+        nextButton.addEventListener(
+            "click",
+            slideNext
+        );
+
+    }
+
+
+    /* LEFT ARROW */
+
+    if (previousButton) {
+
+        previousButton.addEventListener(
+            "click",
+            slidePrevious
+        );
+
+    }
+
+
+    /* =====================================
+       AUTOMATIC MOVEMENT
+       5000 = 5 seconds
+    ===================================== */
+
+    let autoSlide =
+        setInterval(slideNext, 5000);
+
+
+    /* Pause when mouse is over cards */
+
+    slider.addEventListener(
+        "mouseenter",
+        function () {
+
+            clearInterval(autoSlide);
+
+        }
+    );
+
+
+    /* Restart after mouse leaves */
+
+    slider.addEventListener(
+        "mouseleave",
+        function () {
+
+            clearInterval(autoSlide);
+
+            autoSlide =
+                setInterval(slideNext, 5000);
+
+        }
+    );
 
 });
 
