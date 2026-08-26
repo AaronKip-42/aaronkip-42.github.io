@@ -11,26 +11,33 @@ content="width=device-width, initial-scale=1.0">
 <meta name="description"
 content="Professional portfolio of Kipngeno Aaron, Public Health and WASH Professional, Researcher, Data Analyst, Health Promotion Advocate and Community Engagement Expert.">
 
-<meta name="author"
-content="Kipngeno Aaron">
+<meta name="author" content="Kipngeno Aaron">
 
 <title>
 Kipngeno Aaron | Public Health & WASH Professional
 </title>
 
+
+<!-- Google Fonts -->
+
 <link
 href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
 rel="stylesheet">
 
-<link
-rel="stylesheet"
-href="style.css?v=6">
+
+<!-- Main CSS -->
+
+<link rel="stylesheet" href="style.css?v=7">
 
 </head>
 
 
 <body>
 
+
+<!-- =====================================
+     HEADER
+===================================== -->
 
 <header>
 
@@ -40,15 +47,25 @@ href="style.css?v=6">
 
 <ul>
 
-<li><a href="#about">About</a></li>
+<li>
+<a href="#about">About</a>
+</li>
 
-<li><a href="#research">Research</a></li>
+<li>
+<a href="#research">Research</a>
+</li>
 
-<li><a href="#publications">Publications</a></li>
+<li>
+<a href="#publications">Publications</a>
+</li>
 
-<li><a href="#experience">Experience</a></li>
+<li>
+<a href="#experience">Experience</a>
+</li>
 
-<li><a href="#contact">Contact</a></li>
+<li>
+<a href="#contact">Contact</a>
+</li>
 
 </ul>
 
@@ -61,7 +78,9 @@ href="style.css?v=6">
 <main>
 
 
-<!-- HERO -->
+<!-- =====================================
+     HERO
+===================================== -->
 
 <section class="hero">
 
@@ -70,7 +89,9 @@ src="profile.jpg"
 alt="Professional portrait of Kipngeno Aaron">
 
 
-<h1>Kipngeno Aaron</h1>
+<h1>
+Kipngeno Aaron
+</h1>
 
 
 <h2 class="professional-title">
@@ -107,11 +128,16 @@ View Research
 
 
 
-<!-- ABOUT -->
+<!-- =====================================
+     ABOUT
+===================================== -->
 
 <section id="about">
 
-<h2>About Me</h2>
+<h2>
+About Me
+</h2>
+
 
 <p>
 I am a Public Health and WASH professional, researcher, data analyst,
@@ -119,6 +145,7 @@ and health promotion advocate with experience in university teaching,
 community health programming, environmental health, sanitation research,
 field research, and stakeholder engagement.
 </p>
+
 
 <p>
 My work combines research, data analysis, public health education,
@@ -131,14 +158,47 @@ and community health challenges.
 
 
 
-<!-- RESEARCH INTERESTS -->
+<!-- =====================================
+     RESEARCH INTERESTS SLIDER
+===================================== -->
 
 <section id="research">
 
-<h2>Research Interests</h2>
+<h2>
+Research Interests
+</h2>
 
-<div class="cards">
 
+<p class="section-intro">
+Explore my key areas of research and professional interest.
+</p>
+
+
+<div class="research-slider-wrapper">
+
+
+<!-- Previous Button -->
+
+<button
+class="slider-btn prev"
+onclick="slideResearch(-1)"
+aria-label="Previous research interests">
+
+&#10094;
+
+</button>
+
+
+
+<!-- Research Slider -->
+
+<div
+class="research-slider"
+id="researchSlider">
+
+
+
+<!-- WASH -->
 
 <div class="research-card">
 
@@ -159,6 +219,8 @@ shared sanitation, and sustainable sanitation interventions.
 
 
 
+<!-- Environmental Health -->
+
 <div class="research-card">
 
 <div class="research-icon">
@@ -178,6 +240,8 @@ and environmental determinants of population health.
 
 
 
+<!-- Community Health -->
+
 <div class="research-card">
 
 <div class="research-icon">
@@ -189,13 +253,15 @@ Community Health
 </h3>
 
 <p>
-Community-based health interventions, health promotion,
-disease prevention, and community engagement.
+Community-based health interventions, disease prevention,
+community health systems, and population health.
 </p>
 
 </div>
 
 
+
+<!-- Public Health Data -->
 
 <div class="research-card">
 
@@ -216,6 +282,8 @@ monitoring and evaluation, and evidence-based decision-making.
 
 
 
+<!-- Occupational Health -->
+
 <div class="research-card">
 
 <div class="research-icon">
@@ -234,19 +302,88 @@ hazard prevention, worker safety, and healthy work environments.
 </div>
 
 
+
+<!-- Health Promotion -->
+
+<div class="research-card">
+
+<div class="research-icon">
+📣
 </div>
+
+<h3>
+Health Promotion
+</h3>
+
+<p>
+Health education, behaviour change communication,
+disease prevention, and community-based health promotion.
+</p>
+
+</div>
+
+
+
+<!-- Community Engagement -->
+
+<div class="research-card">
+
+<div class="research-icon">
+🤝
+</div>
+
+<h3>
+Community Engagement
+</h3>
+
+<p>
+Community participation, stakeholder engagement,
+community empowerment, and locally responsive health programmes.
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<!-- Next Button -->
+
+<button
+class="slider-btn next"
+onclick="slideResearch(1)"
+aria-label="Next research interests">
+
+&#10095;
+
+</button>
+
+
+</div>
+
+
+<p class="slider-instruction">
+Use the arrows or swipe to explore research interests.
+</p>
 
 </section>
 
 
 
-<!-- PUBLICATIONS -->
+<!-- =====================================
+     PUBLICATIONS
+===================================== -->
 
 <section id="publications">
 
-<h2>Research Publications</h2>
+<h2>
+Research Publications
+</h2>
 
 
+
+<!-- PUBLICATION 1 -->
 
 <article class="card">
 
@@ -255,32 +392,54 @@ Environmental Drivers of Faecal Sludge Management in Arid and Semi-Arid Areas:
 A Case Study of Isiolo Sub-County, Kenya
 </h3>
 
-<p>
-<strong>Authors:</strong>
-Muthuri, J. K., Kirimi, L. M., Mburugu, K. N., &amp; Kipngeno, A.
-</p>
 
 <p>
-<strong>Year:</strong> 2025
+
+<strong>
+Authors:
+</strong>
+
+Muthuri, J. K., Kirimi, L. M., Mburugu, K. N.,
+&amp; Kipngeno, A.
+
 </p>
 
+
 <p>
+
+<strong>
+Year:
+</strong>
+
+2025
+
+</p>
+
+
+<p>
+
 <em>
 International Journal of Innovative Science and Research Technology,
 10(9), 2031–2038.
 </em>
+
 </p>
+
 
 <a
 href="https://doi.org/10.38124/ijisrt/25sep008"
 target="_blank"
 rel="noopener noreferrer">
+
 View DOI Publication
+
 </a>
 
 </article>
 
 
+
+<!-- PUBLICATION 2 -->
 
 <article class="card">
 
@@ -289,32 +448,54 @@ Assessment of Health Risk Associated with Sanitation System:
 A Case Study of Iten Municipality, Elgeyo-Marakwet, Kenya
 </h3>
 
-<p>
-<strong>Authors:</strong>
-Kiprop, C. J., Rutto, J. J., Kithinji, D. K., &amp; Kipngeno, A.
-</p>
 
 <p>
-<strong>Year:</strong> 2025
+
+<strong>
+Authors:
+</strong>
+
+Kiprop, C. J., Rutto, J. J., Kithinji, D. K.,
+&amp; Kipngeno, A.
+
 </p>
 
+
 <p>
+
+<strong>
+Year:
+</strong>
+
+2025
+
+</p>
+
+
+<p>
+
 <em>
 International Journal of Innovative Science and Research Technology,
 10(7), 405–414.
 </em>
+
 </p>
+
 
 <a
 href="https://doi.org/10.38124/ijisrt/25jul043"
 target="_blank"
 rel="noopener noreferrer">
+
 View DOI Publication
+
 </a>
 
 </article>
 
 
+
+<!-- PUBLICATION 3 -->
 
 <article class="card">
 
@@ -323,27 +504,46 @@ Social-Cultural Factors Influence on Management of Shared Sanitation
 in Nakuru Town West Slums
 </h3>
 
+
 <p>
-<strong>Authors:</strong>
+
+<strong>
+Authors:
+</strong>
+
 Kipngeno, A., Kubai, P., &amp; Mutembei, J.
+
 </p>
 
-<p>
-<strong>Year:</strong> 2024
-</p>
 
 <p>
+
+<strong>
+Year:
+</strong>
+
+2024
+
+</p>
+
+
+<p>
+
 <em>
 International Journal of Innovative Science and Research Technology,
 2613–2625.
 </em>
+
 </p>
+
 
 <a
 href="https://doi.org/10.38124/ijisrt/IJISRT24AUG1709"
 target="_blank"
 rel="noopener noreferrer">
+
 View DOI Publication
+
 </a>
 
 </article>
@@ -353,13 +553,16 @@ View DOI Publication
 
 
 
-<!-- EXPERIENCE -->
+<!-- =====================================
+     PROFESSIONAL EXPERIENCE
+===================================== -->
 
 <section id="experience">
 
 <h2>
 Professional Experience
 </h2>
+
 
 
 <div class="experience-item">
@@ -369,6 +572,7 @@ Graduate Teaching Assistant
 </h3>
 
 <p>
+
 <strong>
 Meru University of Science and Technology
 </strong>
@@ -376,6 +580,7 @@ Meru University of Science and Technology
 <br>
 
 2025 – Present
+
 </p>
 
 </div>
@@ -389,6 +594,7 @@ Research Assistant
 </h3>
 
 <p>
+
 <strong>
 ECoViro Consultancy Ltd
 </strong>
@@ -396,6 +602,7 @@ ECoViro Consultancy Ltd
 <br>
 
 2024
+
 </p>
 
 </div>
@@ -409,6 +616,7 @@ Public Health Officer &amp; Community Health Assistant
 </h3>
 
 <p>
+
 <strong>
 Longisa County Referral Hospital
 </strong>
@@ -416,6 +624,7 @@ Longisa County Referral Hospital
 <br>
 
 2022 – 2023
+
 </p>
 
 </div>
@@ -425,13 +634,16 @@ Longisa County Referral Hospital
 
 
 
-<!-- CONTACT -->
+<!-- =====================================
+     CONTACT
+===================================== -->
 
 <section id="contact">
 
 <h2>
 Connect With Me
 </h2>
+
 
 <p>
 I welcome opportunities for research collaboration,
@@ -443,47 +655,65 @@ and community-based programmes.
 
 <p>
 
-<strong>Email:</strong>
+<strong>
+Email:
+</strong>
 
 <a href="mailto:aronkemboi01@gmail.com">
+
 aronkemboi01@gmail.com
+
 </a>
 
 </p>
 
 
+
 <div class="profile-links">
+
 
 <a
 href="https://www.linkedin.com/in/aaron-kipngeno-933003202"
 target="_blank"
 rel="noopener noreferrer">
+
 LinkedIn
+
 </a>
+
 
 
 <a
 href="https://orcid.org/0009-0007-0854-3201"
 target="_blank"
 rel="noopener noreferrer">
+
 ORCID
+
 </a>
+
 
 
 <a
 href="https://www.researchgate.net/profile/Kipngeno-Aaron"
 target="_blank"
 rel="noopener noreferrer">
+
 ResearchGate
+
 </a>
+
 
 
 <a
 href="https://github.com/AaronKip-42"
 target="_blank"
 rel="noopener noreferrer">
+
 GitHub
+
 </a>
+
 
 </div>
 
@@ -495,6 +725,10 @@ GitHub
 
 
 
+<!-- =====================================
+     FOOTER
+===================================== -->
+
 <footer>
 
 <p>
@@ -502,10 +736,42 @@ GitHub
 </p>
 
 <p>
-Public Health &amp; WASH Professional | Researcher | Data Analyst
+Public Health &amp; WASH Professional |
+Researcher | Data Analyst
 </p>
 
 </footer>
+
+
+
+<!-- =====================================
+     RESEARCH SLIDER JAVASCRIPT
+===================================== -->
+
+<script>
+
+function slideResearch(direction) {
+
+    const slider =
+        document.getElementById("researchSlider");
+
+    const card =
+        slider.querySelector(".research-card");
+
+    const distance =
+        card.offsetWidth + 22;
+
+    slider.scrollBy({
+
+        left: direction * distance,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+</script>
 
 
 </body>
