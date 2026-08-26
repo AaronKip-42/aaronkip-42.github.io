@@ -17,3 +17,60 @@ body {
 h1, h2, h3 {
     font-family: 'Merriweather', Georgia, serif;
 }
+
+/* ===== Improved Professional Background ===== */
+
+body {
+    background-color: #ffffff;
+    color: #26332d;
+}
+
+/* Main content sections */
+section {
+    background-color: #ffffff;
+}
+
+/* Hero background */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #f8fbf9 0%,
+        #edf5f0 100%
+    );
+}
+
+/* Research section */
+#research {
+    background-color: #f5f8f6;
+}
+
+/* Publications section */
+#publications {
+    background-color: #ffffff;
+}
+
+/* Experience section */
+#experience {
+    background-color: #f5f8f6;
+}
+
+/* Contact section */
+#contact {
+    background-color: #ffffff;
+}
+
+/* Cards */
+.card,
+.cards div {
+    background-color: #ffffff;
+}
+
+/* Header */
+header {
+    background: #12372A;
+}
+
+/* Footer */
+footer {
+    background: #12372A;
+}
