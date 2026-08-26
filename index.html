@@ -27,7 +27,7 @@ rel="stylesheet">
 
 <!-- Main CSS -->
 
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 
 </head>
 
@@ -180,8 +180,8 @@ Explore my key areas of research and professional interest.
 <!-- Previous Button -->
 
 <button
+type="button"
 class="slider-btn prev"
-onclick="slideResearch(-1)"
 aria-label="Previous research interests">
 
 &#10094;
@@ -351,8 +351,8 @@ community empowerment, and locally responsive health programmes.
 <!-- Next Button -->
 
 <button
+type="button"
 class="slider-btn next"
-onclick="slideResearch(1)"
 aria-label="Next research interests">
 
 &#10095;
@@ -745,31 +745,68 @@ Researcher | Data Analyst
 
 
 <!-- =====================================
-     RESEARCH SLIDER JAVASCRIPT
+     WORKING RESEARCH SLIDER JAVASCRIPT
 ===================================== -->
 
 <script>
 
-function slideResearch(direction) {
+document.addEventListener("DOMContentLoaded", function () {
 
     const slider =
         document.getElementById("researchSlider");
 
-    const card =
-        slider.querySelector(".research-card");
+    const previousButton =
+        document.querySelector(".slider-btn.prev");
 
-    const distance =
-        card.offsetWidth + 22;
+    const nextButton =
+        document.querySelector(".slider-btn.next");
 
-    slider.scrollBy({
 
-        left: direction * distance,
+    if (!slider || !previousButton || !nextButton) {
+        console.log("Research slider elements were not found.");
+        return;
+    }
 
-        behavior: "smooth"
+
+    function getScrollDistance() {
+
+        const card =
+            slider.querySelector(".research-card");
+
+        if (!card) {
+            return 300;
+        }
+
+        return card.getBoundingClientRect().width + 22;
+    }
+
+
+    nextButton.addEventListener("click", function () {
+
+        slider.scrollBy({
+
+            left: getScrollDistance(),
+
+            behavior: "smooth"
+
+        });
 
     });
 
-}
+
+    previousButton.addEventListener("click", function () {
+
+        slider.scrollBy({
+
+            left: -getScrollDistance(),
+
+            behavior: "smooth"
+
+        });
+
+    });
+
+});
 
 </script>
 
