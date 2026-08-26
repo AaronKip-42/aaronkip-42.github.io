@@ -199,6 +199,7 @@ class="research-slider"
 id="researchSlider">
 
 
+
 <!-- 1. WASH -->
 
 <div class="research-card">
@@ -346,6 +347,7 @@ community empowerment, and locally responsive health programmes.
 
 
 </div>
+
 
 
 <!-- RIGHT ARROW -->
@@ -747,6 +749,7 @@ Researcher | Data Analyst
 
 <!-- =====================================
      AUTOMATIC RESEARCH SLIDER
+     SPEED: 2 SECONDS
 ===================================== -->
 
 <script>
@@ -768,7 +771,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    /* Calculate the width of one card */
+    /* Get width of one research card */
 
     function getScrollDistance() {
 
@@ -783,7 +786,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    /* Move to the next card */
+    /* Move forward */
 
     function slideNext() {
 
@@ -791,7 +794,8 @@ document.addEventListener("DOMContentLoaded", function () {
             slider.scrollWidth - slider.clientWidth;
 
 
-        /* Return to beginning after last card */
+        /* When the slider reaches the end,
+           return to the first research card */
 
         if (slider.scrollLeft >= maxScroll - 10) {
 
@@ -818,10 +822,30 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function slidePrevious() {
 
-        slider.scrollBy({
-            left: -getScrollDistance(),
-            behavior: "smooth"
-        });
+        const maxScroll =
+            slider.scrollWidth - slider.clientWidth;
+
+
+        /* If already at beginning,
+           go to the end */
+
+        if (slider.scrollLeft <= 10) {
+
+            slider.scrollTo({
+                left: maxScroll,
+                behavior: "smooth"
+            });
+
+        }
+
+        else {
+
+            slider.scrollBy({
+                left: -getScrollDistance(),
+                behavior: "smooth"
+            });
+
+        }
 
     }
 
@@ -851,15 +875,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     /* =====================================
-       AUTOMATIC MOVEMENT
-       5000 = 5 seconds
+       AUTO SLIDE EVERY 2 SECONDS
+       2000 milliseconds = 2 seconds
     ===================================== */
 
     let autoSlide =
-        setInterval(slideNext, 5000);
+        setInterval(slideNext, 2000);
 
 
-    /* Pause when mouse is over cards */
+    /* Pause when mouse is over slider */
 
     slider.addEventListener(
         "mouseenter",
@@ -871,7 +895,7 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 
-    /* Restart after mouse leaves */
+    /* Continue when mouse leaves */
 
     slider.addEventListener(
         "mouseleave",
@@ -880,7 +904,7 @@ document.addEventListener("DOMContentLoaded", function () {
             clearInterval(autoSlide);
 
             autoSlide =
-                setInterval(slideNext, 5000);
+                setInterval(slideNext, 2000);
 
         }
     );
