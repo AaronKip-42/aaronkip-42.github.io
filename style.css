@@ -556,3 +556,118 @@ footer {
     }
 
 }
+
+/* ==========================================
+   RESEARCH INTEREST ICONS & ANIMATION
+========================================== */
+
+.research-card {
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.research-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 14px 28px rgba(47, 107, 91, 0.20);
+}
+
+
+/* Research icons */
+
+.research-icon {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 2rem;
+
+    background: #C8DDD1;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 5px 12px rgba(47, 107, 91, 0.15);
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease;
+}
+
+
+/* Icon movement */
+
+.research-card:hover .research-icon {
+    transform: scale(1.12) rotate(4deg);
+
+    background: #B5D1C1;
+}
+
+
+/* Cards appear smoothly */
+
+.research-card {
+    animation: researchFade 0.8s ease both;
+}
+
+
+@keyframes researchFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Slight delay for each card */
+
+.research-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.research-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.research-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.research-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.research-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+
+/* Accessibility: reduce movement when requested */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .research-card,
+    .research-icon {
+        animation: none;
+        transition: none;
+    }
+
+}
